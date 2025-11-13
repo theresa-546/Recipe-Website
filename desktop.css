@@ -1,0 +1,192 @@
+/* navigation bar */
+.navBar{
+  position: fixed;
+  height: 100%;
+  background-color: #fcbf49;
+  width: 200px;
+  font-family: 'Amatic SC', cursive;
+  font-size: 2em;
+  letter-spacing: 2px;
+}
+
+nav{
+  margin-top: 130px;
+}
+
+nav a{
+  display: block;
+  color: #003049;
+  padding: 15px;
+  text-decoration: none;
+  text-align: center;
+/*   border-bottom: solid white; */
+}
+
+nav:hover a{
+  color: #003049;
+  opacity:0.3;
+  transition: .2s ease;
+}
+
+nav a:hover{
+  opacity: 1;
+  background-color: white;
+}
+
+
+/* content */
+body{
+  display: flex;
+  flex-direction: row;
+}
+
+.content{
+  display: flex;
+  flex-direction: column;
+  margin-left: 240px;
+  color: #003049;
+}
+
+.headingImg{
+  width: 80%;
+  height: 100%;
+  position: relative;
+  margin-left: 100px;
+}
+
+p.heading{
+  font-family: 'Amatic SC', cursive;
+  text-align: center;
+  font-size: 50px;
+  margin: 25px;
+  letter-spacing: 2px;
+  align-self: center;
+}
+
+.bodyText{
+  font-size: 1.125em;
+  font-family: 'Open Sans', sans-serif;
+  margin: 25px;
+
+}
+
+
+/* form */
+.mainForm{
+  width: 300px;
+  height: 300px;
+  margin-bottom: 50px;
+  align-self: center;
+  maring-top: 100px;
+}
+
+.form{
+  width: 300px;
+  height: 300px;
+  margin-bottom: 50px;
+  margin: 15px;
+}
+
+fieldset{
+  border-radius: 10px;
+  background: #fcbf49;
+  border:hidden;
+}
+
+#signupform label, button{
+  font-size: 1.59em;
+  font-family: 'Amatic SC', cursive;
+  border-radius: 10px;
+  border:hidden;
+  color: #003049;
+}
+
+input{
+  height: 20px;
+}
+
+textarea, input{
+  border: hidden;
+  border-radius: 5px;
+}
+
+#message{
+  width: 350px;
+  height: 150px;
+}
+
+/* images in content */
+
+.images{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.content_img{
+ position: relative;
+ width: 300px;
+ height: 400px;
+ margin: 15px;
+ display:flex;
+ justify-content: center;
+}
+
+.image_text{
+ position: absolute;
+ color: #003049;
+ align-self: center;
+ text-align: center;
+ font-family: 'Open Sans', sans-serif;
+ font-size: 1.5em;
+ opacity: 0;
+ visibility: hidden;
+ transition: visibility 0s, opacity 0.3s linear; 
+ transition: visibility 0s, opacity 0.3s linear;
+}
+
+.content_img:hover{
+ cursor: pointer;
+}
+
+.content_img:hover div{
+ visibility: visible;
+ opacity: 1;
+}
+
+.content_img:hover img{
+  opacity: 0.35;
+  transition: visibility 0s, opacity 0.3s linear; 
+}
+
+/* box button */
+
+.box{
+  border: hidden;
+  width: 50px;
+  height: 50px;
+  background-color: #fcbf49;
+  border-radius: 10px;
+  margin: 15px;
+}
+
+.box:hover{
+  cursor:pointer;
+}
+
+.suggestion_corner{
+  display:flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+#suggestionBoxText{
+  font-size: 1.60em;
+  font-family: 'Amatic SC', cursive;
+  letter-spacing: 2px;
+}
+

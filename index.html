@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Main</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+    <!-- Media query for narrow browser width -->
+    <link rel="stylesheet" media="only screen and (max-width: 480px)" href="mobile.css">
+    <!-- Media query for medium browser width -->
+    <link rel="stylesheet" media="only screen and (min-width: 481px) and (max-width: 960px)" href="tablet.css">
+    <!-- Media query for full browser width -->
+    <link rel="stylesheet" media="only screen and (min-width: 961px)" href="desktop.css">
+    <!-- Prevent smartphones from scaling pages down -->
+    <meta name="viewport" content="initial-scale=1">
+    <link href="https://fonts.googleapis.com/css?family=Amatic+SC:700|Open+Sans&display=swap" rel="stylesheet">
+    <!-- import the webpage's javascript file -->
+    <script src="script.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="js/jquery.validate.js"></script>
+  </head>  
+  
+  <body>
+    
+   <div class="navBar">
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="page2.html">Breakfast</a>
+        <a href="page3.html">Lunch</a>
+        <a href="page4.html">Dinner</a>
+        <a href="page5.html">Snacks</a>
+     </nav>
+    </div>
+
+
+    <div class="content">
+      <p class="heading">About</p>
+      
+      <p class="bodyText"> Hi! Because of our current quarantine situation, I wanted to create a site to share some easy recipes that I personally enjoy. 
+        Most of these recipes don't require too many ingredients so hopefully you can find one to make without having to go on a grocery trip.
+        
+        </p> <br/>
+      <p class="bodyText">If you have any suggestions for other recipes please let me know through the form below!</p> <br/><br>
+
+      <div class="mainForm">
+      
+       <form id="signupform"
+         action="https://formspree.io/mknvdbww"
+         method="POST">
+         <fieldset>
+
+           <label>
+           Your email:
+           <input id="email" type="email" name="_replyto" required>
+             </label>
+
+           <br>
+           <br>
+
+           <label>
+             Recipe Suggestions:
+             <textarea id="message" name="message" required></textarea>
+           </label>
+
+           <br>
+            <br>
+         <!-- your other form fields go here -->
+           <button type="submit">Send</button>
+         </fieldset>
+
+         </form>
+      </div>
+    </div>
+   
+  </body>
+</html>
